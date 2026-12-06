@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chill-fi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="content">
+        <span id="background"></span>
+        <img draggable="false" id="element" src="kiki.png" alt="element">
+    </main>
+    <aside id="menu">
+        <label style="grid-area: test;align-self: center; background-color: #0007;width: min-content; justify-self: center;"><h1>ciao</h1></label>
+        <label style="grid-area: settings; margin: 2.5px 10px; transition: all 0.7s ease; position: relative;width: min-content;" id="settingsTitle"><h1>Settings</h1></label>
+        <section id="settings">
+            <h1 style="text-align: center;margin: 10px; font-size: 40px; transform: scaleX(1.5);">Settings:</h1>
+            <div>
+                <label for="range"> Element position</label>
+                <input type="range" name="positionXElement" id="posXElementINPUT" min="-1000" max="1000">
+                <input type="range" name="positionYElement" id="posYElementINPUT" min="-1000" max="1000">
+            </div>
+            <div>
+                <label for="number">Element size</label>
+                <input type="number" name="sizeElement" id="sizeElementINPUT" min="1" max="3000" value="300">
+            </div>
+            <div>
+                <label for="range">Element rotation</label>
+                <input type="range" name="rotateElement" id="rotateElementINPUT" min="-720" max="720">
+            </div>
+            <div>
+                <label for="range">Element opacity</label>
+                <input type="range" name="opacityElement" id="opacityElementINPUT" min="0" max="100" value="100">
+            </div>
+            <div>
+                <label for="text">Element image</label>
+                <input type="text" name="sourceElement" id="sourceElementINPUT" minlength="5" maxlenght="250">
+                <button onclick='var sourceElementINPUT = document.getElementById("sourceElementINPUT").value; document.getElementById("element").src = sourceElementINPUT;'>apply</button>
+            </div>
+            <div>
+                <label for="text">Background image</label>
+                <input type="text" name="background" id="sourceBackgroundINPUT" minlength="5" maxlenght="250">
+                <button onclick='var sourceBackgroundINPUT = document.getElementById("sourceBackgroundINPUT").value; document.getElementById("background").style.backgroundImage = "url(" + sourceBackgroundINPUT + ")"'>apply</button>
+            </div>
+            <div>
+                <p>Background size</p>
+                <label for="checkbox">cover</label>
+                <input type="checkbox" name="sizeBackground" id="sizeBackgroundINPUT">
+                <label for="checkbox">contain</label>
+            </div>
+            <div>
+                <p>Parallax effect</p>
+                <label for="parallax">Content</label>
+                <input type="checkbox" name="parallax" id="parallaxINPUT" checked>
+                <label for="menuParallax">Menu</label>
+                <input type="checkbox" name="menuParallax" id="menuParallaxINPUT">
+            </div>
+        </section>
+        
+    </aside>
+    <script src="script.js"></script>
+</body>
+</html>
