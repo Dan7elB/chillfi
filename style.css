@@ -40,19 +40,25 @@ h1,p,label{
     
 }
 #element{
-    transition: transform 0.5s cubic-bezier(0, 0, 0.29, 1), rotate 0.15s ease-out, opacity 0.15s ease-out, top 0.15s ease-out, left 0.15s ease-out;
+    transition: transform 0.6s cubic-bezier(0, 0, 0.29, 1), rotate 0.15s ease-out, opacity 0.15s ease-out, top 0.15s ease-out, left 0.15s ease-out;
     position: relative !important;
 }
 
-aside{
+#menu{
     width: 100vw;
     height: 100vh;
+    padding: 5vw;
     position: absolute;
     display: grid;
-    grid-template-areas: "settings none" "settings none";
+    grid-template-columns: 33vw 34vw 33vw;
+    grid-template-areas: "settings test notification"
+                         "settings test none"
+                         "settings test none";
     align-content: end;
     align-items: end;
-    transition: backdrop-filter 0.7s ease;
+    transition: all 0.7s ease,transform 0.6s cubic-bezier(0, 0, 0.29, 1) !important;
+    backdrop-filter: blur(0px);
+    
 }
 #settings{
     grid-area: settings;
@@ -102,19 +108,10 @@ aside{
     width: auto;
     display: flex;
     justify-content: space-between;
+}
 
-    /*grid-template-rows: auto auto auto;
-    grid-template-columns: auto;
-    align-items: start;*/
-}
-/*
-aside input{
-    margin: 0;
-}
-aside label{text-align: center;}
-aside:hover{
-    opacity: 1;
-}*/
+
+
 @media screen and (max-width:768px) {
     #settings{
         min-width: none;
