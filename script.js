@@ -34,7 +34,7 @@ function settingsUpdate(){
     // Element
     element.style.transform = `translate(${posXElementINPUT}, ${posYElementINPUT}) rotate(${rotateElementINPUT})`;
     element.style.width = sizeElementINPUT;
-    element.style.opacity = opacityElementINPUT;
+    element.style.opacity = localStorage.getItem("myCat");;
 
     // Background
     (sizeBackgroundINPUT.checked) ? background.style.backgroundSize = "contain": background.style.backgroundSize = "cover";
@@ -80,6 +80,7 @@ setTimeout(function(){
                     mode = "menu";
                     menu.style.transform = "scale(1)";
                     menu.style.opacity = "1";
+                    localStorage.setItem("Opacity", "0.5");
                 }
             }
 
