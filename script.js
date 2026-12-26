@@ -34,7 +34,7 @@ function settingsUpdate(){
     // Element
     element.style.transform = `translate(${posXElementINPUT}, ${posYElementINPUT}) rotate(${rotateElementINPUT})`;
     element.style.width = sizeElementINPUT;
-    element.style.opacity = localStorage.getItem("myCat");;
+    element.style.opacity = localStorage.getItem("myCat");
 
     // Background
     (sizeBackgroundINPUT.checked) ? background.style.backgroundSize = "contain": background.style.backgroundSize = "cover";
